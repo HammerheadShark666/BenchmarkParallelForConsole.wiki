@@ -42,7 +42,7 @@ Three different loops are benchmarked.
 |               Method |     Mean | Error |
 |--------------------- |---------:|------:|
 |              ForLoop | 15.338 s |    NA |
-|      ParallelForLoop | 9.831 s  |    NA |
+|    ParallelForLoop** | 9.831 s  |    NA |
 | ParallelForLoopAsync | 10.785 s |    NA |
 
 ### 10 files x 10000 records - saving 500 at a time 
@@ -63,15 +63,15 @@ Three different loops are benchmarked.
 
 ### 100 files x 10000 records - saving 250 at a time 
 
-|               Method |     Mean | Error |
-|--------------------- |---------:|------:|
-|              ForLoop | 126.33 s |    NA |
-|      ParallelForLoop | 104.19 s |    NA |
-| ParallelForLoopAsync |  79.09 s |    NA |
+|               Method    |     Mean | Error |
+|---------------------    |---------:|------:|
+|              ForLoop    | 126.33 s |    NA |
+|      ParallelForLoop    | 104.19 s |    NA |
+| ParallelForLoopAsync*** |  79.09 s |    NA |
 
 ## Conclusion
 
-When processing 10 files x 10000 records the optimal process is to use the Parallel.ForEach loop and save 250 records at a time.
+**When processing 10 files x 10000 records the optimal process is to use the Parallel.ForEach loop and save 250 records at a time.
 
-When processing 100 files x 10000 records the optimal process is to use the Parallel.ForEachAsync loop and save 250 records at a time.
+***When processing 100 files x 10000 records the optimal process is to use the Parallel.ForEachAsync loop and save 250 records at a time.
 
